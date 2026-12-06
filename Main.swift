@@ -1,5 +1,5 @@
 print("Welcome to QuickCheck")
-")print("ho are youre curent patientws:
+print("ho are youre curent patientws:")
 
 structure Patient{
   var Name: String
