@@ -12,3 +12,9 @@ print("What's the patients name?")
 let Name = ReadLine()
 
 print("What is their age?")
+
+print("What medications are they on")
+let Meds = ReadLine()
+
+print("Are they on oxygena")
+let Oxygen = ReadLine()
